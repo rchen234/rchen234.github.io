@@ -118,7 +118,7 @@
 
 - G. Du, R. Chen, L. Wei, "On the convexification of a class of mixed-integer conic sets" [\[arXiv\]](https://arxiv.org/abs/2511.00452) [\[OO\]](https://optimization-online.org/2025/11/on-the-convexification-of-a-class-of-mixed-integer-conic-sets/)
 
-- R. Chen, O. Günlük, A. Lodi, G. Wang, "Online decision making with fairness over time" [\[arXiv\]](https://arxiv.org/abs/2211.03997)
+- R. Chen, O. Günlük, A. Lodi, G. Wang, "Online nonconvex decision making with approximate oracles" [\[arXiv\]](https://arxiv.org/abs/2211.03997)
 
 ### Other Publications
 - R. Chen, "Valid inequalities and integer programming formulations for stochastic integer programming and some machine learning problems", [Ph.D. Dissertation](https://www.proquest.com/docview/2598662096)
