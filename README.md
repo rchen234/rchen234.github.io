@@ -78,13 +78,13 @@
 ### Journal Papers
 - R. Messana, R. Chen, A. Lodi, A. Ceselli, "[Solving 0-1 integer programs with unknown knapsack constraints using membership oracles](https://link.springer.com/article/10.1007/s10589-026-00853-6)", *Computational Optimization and Applications* (accepted), 2026+ [\[view-only\]](https://rdcu.be/9oB1sADmdt1a) [\[arXiv\]](https://arxiv.org/abs/2405.14090)
 
-- B. van Rossum, R. Chen, A. Lodi, "[Enforcing TSP-optimality in fair vehicle routing by cutting planes](https://www.sciencedirect.com/science/article/pii/S0167637726001367#sec0013a)", *Operations Research Letters* (accepted), 2026+ [\[arXiv\]](https://arxiv.org/abs/2604.23748)
+- B. van Rossum, R. Chen, A. Lodi, "[Enforcing TSP-optimality in fair vehicle routing by cutting planes](https://www.sciencedirect.com/science/article/pii/S0167637726001367#sec0013a)", *Operations Research Letters* 70 107539, 2027 [\[arXiv\]](https://arxiv.org/abs/2604.23748)
 
-- R. Chen, D. Liu, N. Jiang, R. Gupta, M. Kilinc, A. Lodi, "[Learning large neighborhood search for maritime inventory routing optimization](https://onlinelibrary.wiley.com/doi/10.1111/itor.70175)", *International Transactions in Operational Research* (Published Online), 2026+ [\[arXiv\]](https://arxiv.org/abs/2502.15244)
+- R. Chen, D. Liu, N. Jiang, R. Gupta, M. Kilinc, A. Lodi, "[Learning large neighborhood search for maritime inventory routing optimization](https://onlinelibrary.wiley.com/doi/10.1111/itor.70175)", *International Transactions in Operational Research* 34(3) 1811-1839, 2027 [\[arXiv\]](https://arxiv.org/abs/2502.15244)
 
 - B. van Rossum, R. Chen, A. Lodi, "[Efficient branching rules for optimizing range and order-based objective functions](https://link.springer.com/article/10.1007/s10107-025-02306-0)", *Mathematical Programming* 216 539-572, 2026 [\[view-only\]](https://rdcu.be/eUREX) [\[arXiv\]](https://arxiv.org/abs/2311.03885)
 
-- R. Chen, H. Zhu, "[The complexity of recognizing facets for the knapsack polytope](https://pubsonline.informs.org/doi/full/10.1287/moor.2024.0481)", *Mathematics of Operations Research* (Ahead of Print), 2025+ [\[arXiv\]](https://arxiv.org/abs/2211.03311)
+- R. Chen, H. Zhu, "[The complexity of recognizing facets for the knapsack polytope](https://pubsonline.informs.org/doi/full/10.1287/moor.2024.0481)", *Mathematics of Operations Research* 51(4) 2874-2884, 2026 [\[arXiv\]](https://arxiv.org/abs/2211.03311)
 
 - R. Chen, O. Günlük, A. Lodi, "[Recovering Dantzig-Wolfe bounds by cutting planes](https://pubsonline.informs.org/doi/full/10.1287/opre.2023.0048)", *Operations Research* 73(2) 1128-1142, 2025 [\[arXiv\]](https://arxiv.org/abs/2301.13149) [\[code\]](https://github.com/rchen234/DWB_cuts) [\[supplement\]](https://drive.google.com/file/d/1TkURMMHE7E4O_yCagzLy5POePP7oCHeW/view?usp=sharing)
 
