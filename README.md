@@ -16,6 +16,8 @@
       <code>Discrete Optimization</code> 
       <code>Optimization Under Uncertainty</code> 
       <code>Applications of Optimization</code>
+      <code>Data Science</code>
+      <code>Machine Learning</code>
     </p>
   </div>
 
