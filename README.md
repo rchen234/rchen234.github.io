@@ -101,7 +101,7 @@
 - R. Chen, J. Luedtke, "[On sample average approximation for two-stage stochastic programs without relatively complete recourse](https://link.springer.com/article/10.1007/s10107-021-01753-9)", *Mathematical Programming* 196 719-754, 2022 [\[view-only\]](https://rdcu.be/cE1Nd) [\[arXiv\]](https://arxiv.org/abs/1912.13078)
 
 ### Referred Conference Proceedings
-- J. Xiong, Z. Sha, W. Liu, R. Chen, A. Wang, W. Yang, X. Luo, R. Sun, ``Sinkhorn Reparameterized Primal-Dual Optimization for Scalable Quadratic Assignment'', *International Conference on Learning Representations* (ICLR, accepted), 2027
+- J. Xiong, Z. Sha, W. Liu, R. Chen, A. Wang, W. Yang, X. Luo, R. Sun, "Sinkhorn Reparameterized Primal-Dual Optimization for Scalable Quadratic Assignment", *International Conference on Learning Representations* (ICLR, accepted), 2027
 
 - Y. Yang, R. Chen, "[Inexact column generation for Bayesian network structure learning via difference-of-submodular optimization](https://papers.nips.cc/paper_files/paper/2025/hash/359a032ba26b13308fef4e3493afcd18-Abstract-Conference.html)", Advances in *Neural Information Processing Systems* (NeurIPS) 38 37355-37381, 2025 [\[arXiv\]](https://arxiv.org/abs/2505.11089)
 
